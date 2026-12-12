@@ -1,0 +1,8 @@
+node_modules
+.next
+.env.local
+.env
+dbtest*.js
+
+# Local Netlify folder
+.netlify
